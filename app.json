@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "do-do",
-    "slug": "do-do",
+    "name": "whisp",
+    "slug": "whisp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
