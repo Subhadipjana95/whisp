@@ -1,53 +1,63 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
-import { Platform } from 'react-native';
-
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
-
-export const Colors = {
+const Theme = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    background: "#FFFFFF",
+    foreground: "#0F172A",
+    card: "#FFFFFF",
+    cardForeground: "#0F172A",
+    popover: "#FFFFFF",
+    popoverForeground: "#0F172A",
+    primary: "#6366F1",
+    primaryForeground: "#FFFFFF",
+    secondary: "#F1F5F9",
+    secondaryForeground: "#0F172A",
+    muted: "#F1F5F9",
+    mutedForeground: "#64748B",
+    accent: "#F1F5F9",
+    accentForeground: "#0F172A",
+    destructive: "#EF4444",
+    destructiveForeground: "#FFFFFF",
+    border: "#E2E8F0",
+    input: "#E2E8F0",
+    ring: "#6366F1",
+    success: "#10B981",
+    successForeground: "#FFFFFF",
+    warning: "#F59E0B",
+    warningForeground: "#FFFFFF",
+    info: "#3B82F6",
+    infoForeground: "#FFFFFF",
+    link: "#6366F1",
+    outline: "#E2E8F0",
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    background: "#0a0a0a",
+    foreground: "#F8FAFC",
+    card: "#020617",
+    cardForeground: "#F8FAFC",
+    popover: "#020617",
+    popoverForeground: "#F8FAFC",
+    primary: "#818CF8",
+    primaryForeground: "#020617",
+    secondary: "#1E293B",
+    secondaryForeground: "#F8FAFC",
+    muted: "#1E293B",
+    mutedForeground: "#94A3B8",
+    accent: "#1E293B",
+    accentForeground: "#F8FAFC",
+    destructive: "#7F1D1D",
+    destructiveForeground: "#F8FAFC",
+    border: "#1E293B",
+    input: "#1E293B",
+    ring: "#818CF8",
+    success: "#059669",
+    successForeground: "#FFFFFF",
+    warning: "#D97706",
+    warningForeground: "#FFFFFF",
+    info: "#2563EB",
+    infoForeground: "#FFFFFF",
+    link: "#818CF8",
+    outline: "#1E293B",
   },
-};
+} as const;
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+export type ThemeType = typeof Theme.light;
+export default Theme;
